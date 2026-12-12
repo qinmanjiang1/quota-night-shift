@@ -1,0 +1,55 @@
+{
+  "name": "quota-night-shift",
+  "version": "0.1.0",
+  "description": "Sleep-time autonomous scheduler for local AI Agent CLIs (Codex, Antigravity, Claude Code) with real quota polling, budget brakes, checkpoint resume, and morning reports.",
+  "type": "module",
+  "bin": {
+    "quota-night-shift": "./dist/src/cli.js",
+    "qns": "./dist/src/cli.js"
+  },
+  "main": "./dist/src/index.js",
+  "types": "./dist/src/index.d.ts",
+  "files": [
+    "dist/src",
+    "skills",
+    "docs/morning-report-preview.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node --test dist/test/*.test.js",
+    "prepublishOnly": "npm run clean && npm run build",
+    "clean": "node -e \"require('node:fs').rmSync('dist', { recursive: true, force: true })\""
+  },
+  "keywords": [
+    "ai-agent",
+    "codex",
+    "claude-code",
+    "antigravity",
+    "quota",
+    "scheduler",
+    "night-shift",
+    "cli",
+    "automation"
+  ],
+  "license": "MIT",
+  "author": "qinmanjiang",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/qinmanjiang1/quota-night-shift.git"
+  },
+  "homepage": "https://github.com/qinmanjiang1/quota-night-shift#readme",
+  "bugs": {
+    "url": "https://github.com/qinmanjiang1/quota-night-shift/issues"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3"
+  }
+}

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="722" viewBox="0 0 960 722" role="img" aria-label="Quota Night Shift 晨报">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090E1A" />
+      <stop offset="100%" stop-color="#11192E" />
+    </linearGradient>
+    <linearGradient id="heroGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1D4ED8" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#0F766E" stop-opacity="0.24" />
+    </linearGradient>
+    <linearGradient id="barOk" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+    <linearGradient id="barBrake" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#EF4444" />
+    </linearGradient>
+    <style>
+      .sans { font-family: 'Microsoft YaHei UI', 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Hiragino Sans GB', 'Segoe UI', system-ui, -apple-system, sans-serif; }
+      .mono { font-family: 'Cascadia Mono', 'Consolas', 'Microsoft YaHei UI', 'SFMono-Regular', ui-monospace, monospace; }
+    </style>
+  </defs>
+  <rect width="960" height="722" rx="20" fill="url(#bgGrad)" />
+  <rect x="1" y="1" width="958" height="720" rx="19" fill="none" stroke="#1E293B" stroke-width="2" />
+  <rect x="40" y="24" width="880" height="88" rx="14" fill="url(#heroGrad)" stroke="#334155" stroke-width="1" />
+  <text x="64" y="58" class="sans" font-size="24" font-weight="700" fill="#F8FAFC">Quota Night Shift · 睡后收入晨报</text>
+  <text x="64" y="86" class="sans" font-size="13" fill="#CBD5E1">结束原因：所有队列任务已完成（codex 达预算线后已平滑切换至 antigravity:3p…</text>
+  <rect x="710" y="40" width="188" height="32" rx="16" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.5" />
+  <text x="804" y="61" text-anchor="middle" class="mono" font-size="13" fill="#7DD3FC">2026-12-12 01:00 → 06:45</text>
+  <rect x="40" y="130" width="208" height="88" rx="12" fill="#0F172A" stroke="#1E293B" />
+  <text x="58" y="160" class="sans" font-size="13" fill="#94A3B8">已完成任务</text>
+  <text x="58" y="196" class="mono" font-size="28" font-weight="700" fill="#34D399">2</text>
+  <rect x="264" y="130" width="208" height="88" rx="12" fill="#0F172A" stroke="#1E293B" />
+  <text x="282" y="160" class="sans" font-size="13" fill="#94A3B8">挂起 / 失败</text>
+  <text x="282" y="196" class="mono" font-size="28" font-weight="700" fill="#94A3B8">0 / 0</text>
+  <rect x="488" y="130" width="208" height="88" rx="12" fill="#0F172A" stroke="#1E293B" />
+  <text x="506" y="160" class="sans" font-size="13" fill="#94A3B8">待审产出文件</text>
+  <text x="506" y="196" class="mono" font-size="28" font-weight="700" fill="#38BDF8">4</text>
+  <rect x="712" y="130" width="208" height="88" rx="12" fill="#0F172A" stroke="#1E293B" />
+  <text x="730" y="160" class="sans" font-size="13" fill="#94A3B8">待人工确认项</text>
+  <text x="730" y="196" class="mono" font-size="28" font-weight="700" fill="#C084FC">2</text>
+  <rect x="40" y="240" width="880" height="180" rx="14" fill="#0F172A" stroke="#1E293B" />
+  <text x="62" y="274" class="sans" font-size="16" font-weight="700" fill="#E2E8F0">各 Agent 额度消耗（开工 → 收工）</text>
+  <line x1="60" y1="292" x2="900" y2="292" stroke="#1E293B" stroke-width="1" />
+  <text x="62" y="316" class="sans" font-size="14" font-weight="600" fill="#F1F5F9">Codex</text>
+  <text x="62" y="336" class="mono" font-size="11" fill="#94A3B8">5h · 完成 3 块</text>
+  <rect x="320" y="310" width="310" height="14" rx="7" fill="#1E293B" />
+  <rect x="320" y="310" width="208" height="14" rx="7" fill="url(#barBrake)" />
+  <line x1="615" y1="306" x2="615" y2="328" stroke="#F8FAFC" stroke-width="2" stroke-opacity="0.7" />
+  <text x="648" y="321" class="mono" font-size="13" font-weight="600" fill="#E2E8F0">95% → 67% (-28pt)</text>
+  <rect x="828" y="305" width="72" height="24" rx="12" fill="#78350F" />
+  <text x="864" y="321" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#FCD34D">已刹车</text>
+  <line x1="60" y1="348" x2="900" y2="348" stroke="#1E293B" stroke-width="1" />
+  <text x="62" y="372" class="sans" font-size="14" font-weight="600" fill="#F1F5F9">Antigravity (Claude/GPT 3…</text>
+  <text x="62" y="392" class="mono" font-size="11" fill="#94A3B8">weekly · 完成 2 块</text>
+  <rect x="320" y="366" width="310" height="14" rx="7" fill="#1E293B" />
+  <rect x="320" y="366" width="138" height="14" rx="7" fill="url(#barOk)" />
+  <line x1="472" y1="362" x2="472" y2="384" stroke="#F8FAFC" stroke-width="2" stroke-opacity="0.7" />
+  <text x="648" y="377" class="mono" font-size="13" font-weight="600" fill="#E2E8F0">49% → 45% (-4.5pt)</text>
+  <rect x="828" y="361" width="72" height="24" rx="12" fill="#064E3B" />
+  <text x="864" y="377" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#6EE7B7">正常</text>
+  <rect x="40" y="440" width="880" height="176" rx="14" fill="#0F172A" stroke="#1E293B" />
+  <text x="62" y="474" class="sans" font-size="16" font-weight="700" fill="#E2E8F0">任务与待审产出清单</text>
+  <line x1="60" y1="492" x2="900" y2="492" stroke="#1E293B" stroke-width="1" />
+  <rect x="62" y="506" width="76" height="24" rx="12" fill="#064E3B" />
+  <text x="100" y="522" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#6EE7B7">已完成</text>
+  <text x="152" y="516" class="sans" font-size="14" font-weight="600" fill="#F8FAFC">重构日期解析工具并补全边界单元测试</text>
+  <text x="152" y="536" class="sans" font-size="11" fill="#94A3B8">3/3 块 · codex→antigravity:3p · 3 个文件 · 分支 night-shift/t-a1b2c3</text>
+  <line x1="60" y1="546" x2="900" y2="546" stroke="#1E293B" stroke-width="1" />
+  <rect x="62" y="560" width="76" height="24" rx="12" fill="#064E3B" />
+  <text x="100" y="576" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#6EE7B7">已完成</text>
+  <text x="152" y="570" class="sans" font-size="14" font-weight="600" fill="#F8FAFC">整理 API 错误码文档并生成变更清单</text>
+  <text x="152" y="590" class="sans" font-size="11" fill="#94A3B8">2/2 块 · antigravity:3p · 1 个文件 · 分支 night-shift/t-d4e5f6</text>
+  <rect x="40" y="634" width="880" height="52" rx="12" fill="#0C192C" stroke="#1E3A5F" />
+  <text x="62" y="665" class="sans" font-size="13" fill="#93C5FD">安全边界：所有改动仅写入隔离待审区/分支 · 零自动合并、零自动发布、零凭证读取 · 请审阅后手动合入</text>
+</svg>
